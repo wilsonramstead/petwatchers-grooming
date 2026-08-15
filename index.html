@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<title>PetWatchers | Dog Grooming in New Port Richey, FL</title>
+<meta name="description" content="PetWatchers is a caring, family-owned dog grooming salon in New Port Richey, FL. Full baths & grooms, nail trims and gentle care for nervous and first-time pups from Linda and the team. 4.8 stars from 58 Google reviews. Call (727) 842-1713.">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wilsoninnovations.net/petwatchers-grooming/">
+<meta property="og:title" content="PetWatchers | Dog Grooming in New Port Richey, FL">
+<meta property="og:description" content="A caring, family-owned dog grooming salon in New Port Richey. Full grooms, nail trims & gentle care for nervous pups. 4.8 stars from 58 Google reviews.">
+<meta property="og:image" content="https://wilsoninnovations.net/petwatchers-grooming/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PetGroomer",
+  "name": "PetWatchers",
+  "image": "https://wilsoninnovations.net/petwatchers-grooming/images/hero.jpg",
+  "url": "https://wilsoninnovations.net/petwatchers-grooming/",
+  "telephone": "+17278421713",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5542 Perkin Dr",
+    "addressLocality": "New Port Richey",
+    "addressRegion": "FL",
+    "postalCode": "34652",
+    "addressCountry": "US"
+  },
+  "areaServed": "New Port Richey, FL",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday"], "opens": "09:00", "closes": "14:00"}
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "58"
+  }
+}
+</script>
+
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --tang:#ef8a3c;
+  --tang-600:#dd6f1f;
+  --tang-700:#b45611;
+  --moss:#7a9560;
+  --moss-600:#5f7a47;
+  --moss-700:#465b32;
+  --honey:#e8a94b;
+  --gold:#e0a53f;
+  --moss-tint:#eef2e6;
+  --moss-tint2:#e6ecd9;
+  --moss-line:#d7e0c7;
+  --tang-tint:#fceadb;
+  --cream:#fbf6ea;
+  --cream-card:#fffdf6;
+  --ink:#2c2a23;
+  --muted:#6f6a5c;
+  --line:rgba(70,91,50,.14);
+  --shadow-sm:0 1px 2px rgba(60,50,30,.06), 0 4px 14px rgba(60,50,30,.07);
+  --shadow-md:0 2px 6px rgba(60,50,30,.08), 0 18px 40px rgba(60,50,30,.13);
+  --shadow-lg:0 10px 30px rgba(60,50,30,.11), 0 30px 70px rgba(60,50,30,.17);
+  --r-sm:12px; --r-md:18px; --r-lg:26px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --maxw:1140px;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);background:var(--cream);line-height:1.62;font-size:17px;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.012em;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:"IBM Plex Sans",sans-serif;font-weight:700;
+  font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--tang-700)}
+.eyebrow::before{content:"";width:26px;height:2px;border-radius:2px;background:var(--tang)}
+.eyebrow.center::after{content:"";width:26px;height:2px;border-radius:2px;background:var(--tang)}
+
+/* ---------- buttons ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-family:"IBM Plex Sans",sans-serif;font-weight:700;font-size:1rem;line-height:1;
+  padding:16px 26px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease), background .3s var(--ease), color .3s var(--ease);
+  overflow:hidden;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .3s var(--ease)}
+.btn-primary{background:linear-gradient(135deg,var(--tang) 0%,var(--tang-600) 100%);color:#fff;box-shadow:var(--shadow-md)}
+.btn-primary::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);
+  transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-primary:hover::after{transform:translateX(120%)}
+.btn-primary:hover svg{transform:translateX(3px)}
+.btn-ghost{background:rgba(255,255,255,.72);color:var(--tang-700);border-color:var(--line);backdrop-filter:blur(6px)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--tang);color:var(--tang-700);box-shadow:var(--shadow-sm)}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(251,246,234,.85);backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{width:42px;height:42px;border-radius:12px;flex:none;background:linear-gradient(135deg,var(--tang),var(--tang-600));
+  display:grid;place-items:center;box-shadow:var(--shadow-sm)}
+.brand-mark svg{width:24px;height:24px}
+.brand-txt{display:flex;flex-direction:column;min-width:0;line-height:1.05}
+.brand-name{font-family:"IBM Plex Serif",serif;font-weight:600;font-size:1.28rem;color:var(--ink);letter-spacing:-.01em}
+.brand-sub{font-size:.66rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--moss-600)}
+.nav-links{display:flex;gap:28px;margin-left:auto}
+.nav-links a{font-weight:600;font-size:.95rem;color:var(--muted);position:relative;padding:4px 0;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--tang);transition:width .3s var(--ease)}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{margin-left:auto}
+.nav-links + .nav-cta{margin-left:0}
+.header-call{display:inline-flex;align-items:center;gap:9px;font-weight:700;padding:11px 20px;border-radius:999px;
+  background:linear-gradient(135deg,var(--tang),var(--tang-600));color:#fff;box-shadow:var(--shadow-sm);
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.header-call:hover{transform:translateY(-1px);box-shadow:var(--shadow-md)}
+.header-call svg{width:17px;height:17px}
+.header-call .lbl{display:inline}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:clamp(560px,86vh,800px);display:flex;align-items:center;
+  background:radial-gradient(120% 90% at 8% 0%, var(--moss-tint) 0%, transparent 55%),
+             radial-gradient(100% 80% at 100% 100%, var(--tang-tint) 0%, transparent 60%),
+             radial-gradient(90% 70% at 94% 8%, #fceecb 0%, transparent 55%),
+             linear-gradient(180deg,var(--cream) 0%,#f4eeda 100%);
+  overflow:hidden;padding:48px 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;width:100%}
+.hero-copy{max-width:34rem}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.05rem);letter-spacing:-.018em;margin:20px 0 0;text-wrap:balance;max-width:19ch}
+.hero h1 .hl{color:var(--tang-600);font-style:italic;font-weight:500}
+.hero .sub{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--muted);margin:20px 0 0;max-width:33rem}
+.hero-cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.trust-chip{margin-top:28px;display:inline-flex;align-items:center;gap:18px;padding:14px 20px;border-radius:16px;
+  background:rgba(255,255,255,.78);border:1px solid var(--line);box-shadow:var(--shadow-sm);backdrop-filter:blur(8px)}
+.trust-chip .stars{color:var(--gold);font-size:1rem;letter-spacing:2px}
+.trust-chip .tnum{font-family:"IBM Plex Serif",serif;font-weight:600;font-size:1.15rem;color:var(--ink)}
+.trust-chip .tlbl{font-size:.8rem;color:var(--muted);font-weight:600;line-height:1.25}
+.trust-div{width:1px;align-self:stretch;background:var(--line)}
+.hero-photo{position:relative}
+.hero-photo .frame{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;transform:rotate(1.4deg)}
+.hero-photo .frame img{width:100%;height:clamp(380px,52vh,540px);object-fit:cover;transform:scale(1.06);
+  animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.13) translate(-1.5%,-2%)}}
+.hero-badge{position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:16px;padding:12px 16px;
+  box-shadow:var(--shadow-md);display:flex;align-items:center;gap:11px;transform:rotate(-2deg)}
+.hero-badge .pill{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--moss),var(--moss-600));
+  display:grid;place-items:center;flex:none}
+.hero-badge .pill svg{width:21px;height:21px}
+.hero-badge b{font-family:"IBM Plex Serif",serif;font-weight:600;font-size:1.02rem;display:block;line-height:1}
+.hero-badge span{font-size:.76rem;color:var(--muted);font-weight:600}
+
+/* ---------- trust strip ---------- */
+.strip{background:linear-gradient(135deg,var(--moss-600),var(--moss-700));color:#fff}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 40px;padding:20px 24px}
+.strip .item{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.96rem}
+.strip .item svg{width:19px;height:19px;color:#cfe0bd;flex:none}
+
+/* ---------- sections ---------- */
+section{position:relative}
+.band{padding:clamp(64px,9vw,110px) 0}
+.band.moss{background:linear-gradient(180deg,var(--moss-tint) 0%,var(--moss-tint2) 100%);
+  border-top:1px solid var(--moss-line);border-bottom:1px solid var(--moss-line)}
+.sec-head{max-width:44rem;margin:0 auto 52px;text-align:center}
+.sec-head.left{margin-left:0;text-align:left}
+.sec-head h2{font-size:clamp(2rem,3.7vw,3.2rem);margin-top:16px;letter-spacing:-.014em;text-wrap:balance}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:1.08rem}
+.center-eb{display:flex;justify-content:center}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.svc{background:var(--cream-card);border:1px solid var(--line);border-radius:var(--r-md);padding:28px 24px;
+  box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:transparent}
+.svc .ic{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;margin-bottom:18px;
+  background:linear-gradient(135deg,#fce3cd,#f8d2ae);color:var(--tang-700)}
+.svc:nth-child(2) .ic{background:linear-gradient(135deg,#e7efdb,#d7e6c3);color:var(--moss-600)}
+.svc:nth-child(3) .ic{background:linear-gradient(135deg,#fceed0,#f6e0af);color:#b98221}
+.svc:nth-child(4) .ic{background:linear-gradient(135deg,#fce3cd,#f8d2ae);color:var(--tang-700)}
+.svc .ic svg{width:28px;height:28px}
+.svc h3{font-size:1.32rem;margin-bottom:9px}
+.svc p{color:var(--muted);font-size:.97rem}
+
+/* about split */
+.about-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.about-photos{position:relative}
+.about-photos .main{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff}
+.about-photos .main img{width:100%;height:clamp(360px,48vw,500px);object-fit:cover;transition:transform .8s var(--ease)}
+.about-photos .main:hover img{transform:scale(1.05)}
+.about-photos .float{position:absolute;right:-18px;bottom:-26px;width:44%;border-radius:var(--r-md);overflow:hidden;
+  border:5px solid #fff;box-shadow:var(--shadow-md)}
+.about-photos .float img{width:100%;height:160px;object-fit:cover}
+.about-copy h2{font-size:clamp(1.9rem,3.5vw,3rem);letter-spacing:-.014em;margin:16px 0 0;text-wrap:balance}
+.about-copy .lead{color:var(--ink);font-size:1.12rem;margin-top:20px;font-weight:500}
+.about-copy p{color:var(--muted);margin-top:16px}
+.feat-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.feat-list li{display:flex;gap:13px;align-items:flex-start;font-weight:500;color:var(--ink)}
+.feat-list .tick{width:26px;height:26px;border-radius:8px;flex:none;background:linear-gradient(135deg,var(--moss),var(--moss-600));
+  display:grid;place-items:center;margin-top:1px}
+.feat-list .tick svg{width:15px;height:15px;color:#fff}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:8px}
+.stat{text-align:center;padding:30px 18px;background:rgba(255,255,255,.66);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-sm)}
+.stat .n{font-family:"IBM Plex Serif",serif;font-weight:600;font-size:clamp(2rem,3.6vw,2.7rem);color:var(--tang-600);line-height:1}
+.stat .n .u{color:var(--gold)}
+.stat .l{font-size:.9rem;color:var(--muted);font-weight:600;margin-top:8px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:16px}
+.gal figure{margin:0;border-radius:var(--r-md);overflow:hidden;position:relative;box-shadow:var(--shadow-sm)}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.gal figure:hover img{transform:scale(1.07)}
+.gal .tall{grid-row:span 2}
+.gal .wide{grid-column:span 2}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:var(--cream-card);border:1px solid var(--line);border-radius:var(--r-md);padding:28px 26px;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.rev:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+.rev .stars{color:var(--gold);letter-spacing:2px;font-size:1rem}
+.rev p{margin-top:14px;color:var(--ink);font-size:.99rem;line-height:1.6}
+.rev .who{margin-top:20px;display:flex;align-items:center;gap:12px}
+.rev .av{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;
+  font-family:"IBM Plex Serif",serif;font-weight:600;font-size:1.05rem;background:linear-gradient(135deg,var(--tang),var(--tang-600))}
+.rev:nth-child(2) .av,.rev:nth-child(5) .av{background:linear-gradient(135deg,var(--moss),var(--moss-600))}
+.rev:nth-child(3) .av{background:linear-gradient(135deg,var(--honey),#c8892b)}
+.rev .who b{display:block;font-weight:700;font-family:"IBM Plex Sans",sans-serif}
+.rev .who span{font-size:.82rem;color:var(--muted)}
+.rev.agg{background:linear-gradient(135deg,var(--tang) 0%,var(--tang-600) 100%);color:#fff;border:0;align-items:center;justify-content:center;text-align:center}
+.rev.agg .big{font-family:"IBM Plex Serif",serif;font-weight:600;font-size:3rem;line-height:1}
+.rev.agg p{color:rgba(255,255,255,.94)}
+
+/* visit / cta */
+.visit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:stretch}
+.visit-card{background:var(--cream-card);border:1px solid var(--line);border-radius:var(--r-lg);padding:36px;box-shadow:var(--shadow-md)}
+.hours-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:.98rem}
+.hours-row:last-of-type{border-bottom:0}
+.hours-row.today{font-weight:700;color:var(--moss-700)}
+.hours-row .day{font-weight:600}
+.hours-row .closed{color:var(--tang-600);font-weight:700}
+.info-line{display:flex;gap:14px;align-items:flex-start;margin-top:18px}
+.info-line .ic{width:40px;height:40px;border-radius:11px;flex:none;background:linear-gradient(135deg,#e7efdb,#d7e6c3);
+  color:var(--moss-600);display:grid;place-items:center}
+.info-line .ic svg{width:20px;height:20px}
+.info-line b{display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.info-line a,.info-line span{font-weight:600;color:var(--ink)}
+.note{margin-top:20px;padding:13px 16px;border-radius:12px;background:rgba(122,149,96,.12);border:1px solid rgba(122,149,96,.32);
+  font-size:.9rem;color:var(--moss-700);font-weight:600;display:flex;gap:9px;align-items:center}
+.note svg{width:18px;height:18px;flex:none}
+.map-card{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-md);border:6px solid #fff;min-height:340px;position:relative}
+.map-card img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+
+/* final cta band */
+.cta-band{background:linear-gradient(135deg,var(--moss-600) 0%,var(--moss-700) 100%);color:#fff;text-align:center;
+  padding:clamp(60px,8vw,96px) 0;position:relative;overflow:hidden}
+.cta-band::before,.cta-band::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.42}
+.cta-band::before{width:340px;height:340px;background:var(--tang);top:-120px;left:-80px}
+.cta-band::after{width:320px;height:320px;background:var(--honey);bottom:-140px;right:-60px}
+.cta-band .wrap{position:relative;z-index:1}
+.cta-band h2{font-size:clamp(2rem,4vw,3.3rem);text-wrap:balance}
+.cta-band p{margin:18px auto 0;max-width:34rem;color:rgba(255,255,255,.92);font-size:1.1rem}
+.cta-band .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.cta-band .btn-primary{background:#fff;color:var(--tang-700)}
+.cta-band .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-band .btn-ghost:hover{color:#fff;border-color:#fff}
+
+/* footer */
+footer{background:var(--ink);color:#cec9bd;padding:56px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand .brand-name{color:#fff}
+.foot-brand p{margin-top:14px;font-size:.94rem;max-width:22rem;color:#a49f92}
+.foot-col h4{font-family:"IBM Plex Sans",sans-serif;font-weight:700;color:#fff;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 16px}
+.foot-col a,.foot-col p{display:block;color:#a49f92;font-size:.95rem;margin-bottom:10px;transition:color .2s}
+.foot-col a:hover{color:#fff}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;font-size:.86rem;color:#8b8779}
+.foot-bottom a{color:#f0ad72;font-weight:600}
+
+/* mobile nav */
+.hamb{display:none;margin-left:12px;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.7);cursor:pointer;align-items:center;justify-content:center;flex:none}
+.hamb svg{width:22px;height:22px;color:var(--ink)}
+.mobile-menu{display:none;flex-direction:column;gap:4px;padding:12px 24px 20px;background:rgba(251,246,234,.98);
+  border-bottom:1px solid var(--line)}
+.mobile-menu a{padding:12px 6px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:0}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);
+  transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+.reveal.in{opacity:1;transform:none;filter:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+@media (max-width:1080px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .nav-links{display:none}
+  .hamb{display:inline-flex}
+  .header-call .lbl{display:none}
+  .header-call{padding:11px 14px}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-photo .frame img{height:clamp(300px,42vh,420px)}
+  .hero h1{max-width:100%}
+  .about-grid{grid-template-columns:1fr;gap:70px}
+  .about-photos .float{width:40%}
+  .visit-grid{grid-template-columns:1fr;gap:28px}
+  .rev-grid{grid-template-columns:1fr}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .brand-sub{display:none}
+  .brand-name{font-size:1.14rem;line-height:1.12}
+  .brand-mark{width:38px;height:38px}
+  .nav{height:64px;gap:10px}
+  .hero{padding:26px 0 40px;min-height:auto}
+  .hero h1{font-size:clamp(2.2rem,8.6vw,2.8rem)}
+  .hero-photo .frame{transform:rotate(0)}
+  .hero-cta .btn{flex:1 1 auto}
+  .trust-chip{gap:12px;padding:12px 15px}
+  .svc-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:14px}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:140px}
+  .gal .wide{grid-column:span 2}
+  .foot-grid{grid-template-columns:1fr;gap:28px}
+  .about-photos .float{position:relative;right:0;bottom:0;width:100%;margin-top:16px}
+  .visit-card{padding:26px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important}
+  .reveal{opacity:1;transform:none;filter:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="PetWatchers home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M4.5 12.5c1.4 0 2.5 1.4 2.5 3S5.9 18 4.5 18 2 16.6 2 15s1.1-2.5 2.5-2.5zm5-4C11 8.5 12 10 12 11.5S11 14 9.5 14 7 12.5 7 11 8 8.5 9.5 8.5zm5 0C16 8.5 17 10 17 11.5S16 14 14.5 14 12 12.5 12 11s1-2.5 2.5-2.5zm5 4c1.4 0 2.5 1.1 2.5 2.5s-1.1 2.5-2.5 2.5S17 16.6 17 15s1.1-2.5 2.5-2.5zM12 14.5c2.5 0 4.5 2 4.5 3.7 0 1.3-1 2.3-2.3 2.3-.9 0-1.4-.4-2.2-.4s-1.3.4-2.2.4c-1.3 0-2.3-1-2.3-2.3 0-1.7 2-3.7 4.5-3.7z"/></svg>
+      </span>
+      <span class="brand-txt">
+        <span class="brand-name">PetWatchers</span>
+        <span class="brand-sub">New Port Richey &middot; Dog Grooming</span>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="header-call" href="tel:+17278421713">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="lbl">(727) 842-1713</span>
+    </a>
+    <button class="hamb" id="hamb" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">New Port Richey, FL &middot; Family-Owned</span>
+      <h1>Gentle grooming for the dogs you <span class="hl">love</span></h1>
+      <p class="sub">A caring, family-owned salon on Perkin Drive where nervous pups relax, first-timers are handled with patience, and every dog leaves clean, comfy and looking their best.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:+17278421713">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call to Book
+        </a>
+        <a class="btn btn-ghost" href="#services">
+          See What We Do
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="trust-chip">
+        <div>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="tlbl"><b class="tnum" style="font-size:.95rem">4.8</b> from 58 Google reviews</div>
+        </div>
+        <div class="trust-div"></div>
+        <div>
+          <div class="tnum">Linda</div>
+          <div class="tlbl">&amp; the grooming team</div>
+        </div>
+        <div class="trust-div"></div>
+        <div>
+          <div class="tnum">Patient</div>
+          <div class="tlbl">with nervous &amp; first-time pups</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="frame">
+        <img src="images/hero.jpg" alt="A freshly groomed Pomeranian with cheerful red bows smiling after its groom at PetWatchers" width="1600" height="901">
+      </div>
+      <div class="hero-badge">
+        <span class="pill" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.35-10-9C.6 8.9 2.1 5.5 5.5 5.5c1.9 0 3.3 1.1 4 2.2.7-1.1 2.1-2.2 4-2.2 3.4 0 4.9 3.4 3.5 6.5-2.5 4.65-9.5 9-9.5 9z"/></svg></span>
+        <div><b>Treated like family</b><span>Gentle, patient care</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="strip">
+  <div class="wrap">
+    <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Family-owned &amp; local</span>
+    <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Gentle with nervous &amp; first-time pups</span>
+    <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Full grooms, baths &amp; nail trims</span>
+    <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Open 7 days a week</span>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="center-eb"><span class="eyebrow center">What We Do</span></span>
+      <h2>Caring grooming, at your dog's pace</h2>
+      <p>From a warm bath to a full groom or a quick nail trim, every pup gets patient, hands-on care &mdash; and leaves fresh, clean and comfortable.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2s1 2 4 2 4-2 4-2M6 8a6 6 0 0 1 12 0c0 4-2 5-2 8a4 4 0 0 1-8 0c0-3-2-4-2-8z"/><circle cx="10" cy="10" r=".6" fill="currentColor"/><circle cx="14" cy="10" r=".6" fill="currentColor"/></svg></div>
+        <h3>Full Bath &amp; Groom</h3>
+        <p>A warm bath, thorough dry, brush-out and a tidy trim &mdash; your pup leaves soft, clean and smelling great.</p>
+      </article>
+      <article class="svc reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 3.5l6 6M20 4L9 15M4 15l5 5M4 20l3-1 8-8-4-4-8 8-1 3z"/></svg></div>
+        <h3>Nail Trims &amp; Pedicures</h3>
+        <p>Quick, careful nail trims and paw tidy-ups &mdash; even for dogs who&rsquo;ve never let anyone touch their feet before.</p>
+      </article>
+      <article class="svc reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.35-10-9C.6 8.9 2.1 5.5 5.5 5.5c1.9 0 3.3 1.1 4 2.2.7-1.1 2.1-2.2 4-2.2 3.4 0 4.9 3.4 3.5 6.5-2.5 4.65-9.5 9-9.5 9z"/></svg></div>
+        <h3>Anxious &amp; Rescue Pups</h3>
+        <p>Nervous or scared? We take our time, work one dog at a time and go at your pet&rsquo;s pace until they&rsquo;re comfortable.</p>
+      </article>
+      <article class="svc reveal d3">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></div>
+        <h3>Puppy&rsquo;s First Groom</h3>
+        <p>A gentle, positive introduction to the groomer &mdash; puppy antics and wiggles very much welcome.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="band moss">
+  <div class="wrap about-grid">
+    <div class="about-photos reveal">
+      <div class="main"><img src="images/groom-salon.jpg" alt="A freshly groomed brindle terrier standing in the PetWatchers grooming salon" width="900" height="1200"></div>
+      <div class="float"><img src="images/comfy.jpg" alt="A relaxed beagle resting on a little couch in the comfortable play area at PetWatchers" width="900" height="1200"></div>
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow">Our Salon on Perkin Drive</span>
+      <h2>A grooming salon that truly cares</h2>
+      <p class="lead">PetWatchers is a clean, welcoming, family-owned dog grooming salon in New Port Richey &mdash; where Linda and the team treat every dog like one of their own.</p>
+      <p>They&rsquo;re patient and kind with the nervous, the newly rescued and the first-timers &mdash; taking the time to work with dogs that other groomers couldn&rsquo;t. Owners describe going above and beyond: a scared pup getting a free bath, an endless coat brushed out just because, and no upcharge for the extra care. It&rsquo;s the kind of small, local business that still puts your pet first.</p>
+      <ul class="feat-list">
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Clean, welcoming and communicative</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Patient with anxious &amp; hard-to-handle dogs</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>Fair prices and honest, caring service</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="band" style="padding-top:clamp(48px,7vw,80px);padding-bottom:clamp(48px,7vw,80px)">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat reveal"><div class="n">4.8<span class="u">&#9733;</span></div><div class="l">Average Google rating</div></div>
+      <div class="stat reveal d1"><div class="n">58</div><div class="l">Five-star-heavy reviews</div></div>
+      <div class="stat reveal d2"><div class="n">7<span class="u">-day</span></div><div class="l">Open every day of the week</div></div>
+      <div class="stat reveal d3"><div class="n">NPR</div><div class="l">On Perkin Dr, New Port Richey</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="band moss">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="center-eb"><span class="eyebrow center">Freshly Groomed</span></span>
+      <h2>Happy faces &amp; good hair days</h2>
+      <p>A few of the pups who leave PetWatchers clean, comfy and looking their very best.</p>
+    </div>
+    <div class="gal">
+      <figure class="tall reveal"><img src="images/shihtzu.jpg" alt="A freshly groomed Shih Tzu wearing a pink bow and collar" width="981" height="1200" loading="lazy"></figure>
+      <figure class="wide reveal d1"><img src="images/hero.jpg" alt="A smiling Pomeranian with red bows after a groom at PetWatchers" width="1600" height="901" loading="lazy"></figure>
+      <figure class="reveal d2"><img src="images/doodle.jpg" alt="A fluffy apricot doodle puppy after its first groom" width="900" height="1200" loading="lazy"></figure>
+      <figure class="tall reveal"><img src="images/cockapoo.jpg" alt="A freshly trimmed white cockapoo on a walk after grooming" width="900" height="1200" loading="lazy"></figure>
+      <figure class="reveal d1"><img src="images/groom-salon.jpg" alt="A neatly groomed brindle terrier in the PetWatchers salon" width="900" height="1200" loading="lazy"></figure>
+      <figure class="wide reveal d2"><img src="images/terrier.jpg" alt="A happy grey terrier mix smiling after a fresh groom" width="675" height="1200" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="center-eb"><span class="eyebrow center">In Their Words</span></span>
+      <h2>Loved by New Port Richey dog parents</h2>
+      <p>A 4.8-star rating from 58 Google reviews &mdash; here&rsquo;s what neighbors say after their pup&rsquo;s visit.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>Clean establishment and very communicative and knowledgeable. Linda was very friendly and made us feel very comfortable. I have a four month old puppy and this was his first time at the groomers. They handled him with care and Grace did an excellent job grooming him despite his puppy antics &mdash; he would not sit still. I was very pleased and will continue using their services.</p>
+        <div class="who"><span class="av">D</span><div><b>Deborah L.</b><span>Google Review</span></div></div>
+      </article>
+      <article class="rev reveal d1">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>I recommend having your dog groomed here! They did an awesome job and strive for perfection to keep you and your dog happy. I truly believe their prices are too cheap for the service they provide &mdash; there are so many places that cost the same or a lot more. My dog hates for his feet to be touched, but Linda had no problem with Dobi.</p>
+        <div class="who"><span class="av">B</span><div><b>Blanchette Industries</b><span>Google Review</span></div></div>
+      </article>
+      <article class="rev reveal d2">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>We have a little rescue min pin who is terrified of everything. I&rsquo;ve taken her to a vet and 2 other groomers who weren&rsquo;t able to touch her feet. Linda took her time with Ruby and worked with her &mdash; she was able to get her nails cut and even said we could bring her back. Our second visit she did even better! Highly recommend. They are so amazing and do what it takes to make your pet feel comfortable!</p>
+        <div class="who"><span class="av">K</span><div><b>Kimberly T.</b><span>Google Review</span></div></div>
+      </article>
+      <article class="rev reveal">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>Took my 3 dogs in to get their nails clipped. They don&rsquo;t do well with other people and get very nervous, and one got very scared. Linda went above and beyond when she absolutely did not have to &mdash; she refused to let me leave until she gave our girl a bath. She was very patient with all 3 of them, and even though it was a lot more work she did not charge me one penny extra. She even trimmed the hair around their little paws and toes. This is the perfect cute little family-owned business &mdash; they&rsquo;ll be my family&rsquo;s new groomer.</p>
+        <div class="who"><span class="av">J</span><div><b>James A.</b><span>Google Review</span></div></div>
+      </article>
+      <article class="rev reveal d1">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>Brought both my dogs in today and they had their pedicures. What a wonderful atmosphere and loving treatment for both my anxious dogs. The owner took the time to brush out my Bella, who has an endless coat of hair, without even asking &mdash; just because she wanted to. Would recommend this groomer to everyone. I&rsquo;ll certainly be back.</p>
+        <div class="who"><span class="av">H</span><div><b>Howard K.</b><span>Google Review</span></div></div>
+      </article>
+      <article class="rev agg reveal d2">
+        <div class="big">4.8&#9733;</div>
+        <p>Rated 4.8 out of 5 across 58 Google reviews from New Port Richey dog families.</p>
+        <a class="btn btn-ghost" style="margin-top:20px;align-self:center;background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.45)" href="tel:+17278421713">Book Your Pup</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit" class="band moss">
+  <div class="wrap">
+    <div class="sec-head left">
+      <span class="eyebrow">Come Say Hi</span>
+      <h2>Visit us in New Port Richey</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card reveal">
+        <div class="info-line">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><b>Find Us</b><a href="https://maps.google.com/?q=PetWatchers+5542+Perkin+Dr+New+Port+Richey+FL+34652" target="_blank" rel="noopener">5542 Perkin Dr, New Port Richey, FL 34652</a></div>
+        </div>
+        <div class="info-line">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <div><b>Call to Book</b><a href="tel:+17278421713">(727) 842-1713</a></div>
+        </div>
+        <div class="info-line">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+          <div><b>Text Us</b><a href="sms:+17278421713">(727) 842-1713</a></div>
+        </div>
+        <h3 style="font-size:1.16rem;margin:26px 0 6px;color:var(--moss-700)">Hours</h3>
+        <div class="hours-row"><span class="day">Monday</span><span>9:00 AM &ndash; 6:00 PM</span></div>
+        <div class="hours-row"><span class="day">Tuesday</span><span>9:00 AM &ndash; 6:00 PM</span></div>
+        <div class="hours-row"><span class="day">Wednesday</span><span>9:00 AM &ndash; 6:00 PM</span></div>
+        <div class="hours-row"><span class="day">Thursday</span><span>9:00 AM &ndash; 6:00 PM</span></div>
+        <div class="hours-row"><span class="day">Friday</span><span>9:00 AM &ndash; 6:00 PM</span></div>
+        <div class="hours-row"><span class="day">Saturday</span><span>9:00 AM &ndash; 6:00 PM</span></div>
+        <div class="hours-row"><span class="day">Sunday</span><span>9:00 AM &ndash; 2:00 PM</span></div>
+        <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg>Appointments fill fast &mdash; call ahead to book your pup&rsquo;s spot.</div>
+      </div>
+      <div class="map-card reveal d1" aria-label="PetWatchers in New Port Richey">
+        <a href="https://maps.google.com/?q=PetWatchers+5542+Perkin+Dr+New+Port+Richey+FL+34652" target="_blank" rel="noopener" style="display:block;height:100%">
+          <img src="images/storefront.jpg" alt="The PetWatchers dog grooming storefront on Perkin Drive in New Port Richey">
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Ready to book your pup?</h2>
+    <p>Give PetWatchers a call to schedule your dog&rsquo;s next groom or nail trim in New Port Richey &mdash; your pup will thank you.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="tel:+17278421713">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (727) 842-1713
+      </a>
+      <a class="btn btn-ghost" href="https://maps.google.com/?q=PetWatchers+5542+Perkin+Dr+New+Port+Richey+FL+34652" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M4.5 12.5c1.4 0 2.5 1.4 2.5 3S5.9 18 4.5 18 2 16.6 2 15s1.1-2.5 2.5-2.5zm5-4C11 8.5 12 10 12 11.5S11 14 9.5 14 7 12.5 7 11 8 8.5 9.5 8.5zm5 0C16 8.5 17 10 17 11.5S16 14 14.5 14 12 12.5 12 11s1-2.5 2.5-2.5zm5 4c1.4 0 2.5 1.1 2.5 2.5s-1.1 2.5-2.5 2.5S17 16.6 17 15s1.1-2.5 2.5-2.5zM12 14.5c2.5 0 4.5 2 4.5 3.7 0 1.3-1 2.3-2.3 2.3-.9 0-1.4-.4-2.2-.4s-1.3.4-2.2.4c-1.3 0-2.3-1-2.3-2.3 0-1.7 2-3.7 4.5-3.7z"/></svg></span>
+          <span class="brand-txt"><span class="brand-name">PetWatchers</span><span class="brand-sub" style="color:#b7c2a3">New Port Richey &middot; Dog Grooming</span></span>
+        </a>
+        <p>A caring, family-owned dog grooming salon on Perkin Drive in New Port Richey, Florida.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Explore</h4>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+      <div class="foot-col">
+        <h4>Get in Touch</h4>
+        <a href="tel:+17278421713">(727) 842-1713</a>
+        <p>5542 Perkin Dr<br>New Port Richey, FL 34652</p>
+        <p>Mon&ndash;Sat: 9AM&ndash;6PM<br>Sun: 9AM&ndash;2PM</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 PetWatchers. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // mobile menu
+  var hamb=document.getElementById('hamb'), menu=document.getElementById('mobileMenu');
+  hamb.addEventListener('click',function(){
+    var open=menu.style.display==='flex';
+    menu.style.display=open?'none':'flex';
+    hamb.setAttribute('aria-expanded',String(!open));
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.style.display='none';hamb.setAttribute('aria-expanded','false');});});
+
+  // scroll reveal
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.reveal');
+  if(reduce||!('IntersectionObserver'in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:0,rootMargin:'0px 0px 12% 0px'});
+  els.forEach(function(e){io.observe(e);});
+  // momentum safety sweep
+  setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<window.innerHeight){e.classList.add('in');}});},400);
+})();
+</script>
+</body>
+</html>
